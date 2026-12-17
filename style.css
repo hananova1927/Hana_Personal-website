@@ -1,0 +1,1634 @@
+
+:root {
+
+    --primary: #101827;
+    --secondary: #182438;
+    --surface: #202e43;
+
+    --accent: #d9a441;
+    --accent-light: #f0c878;
+
+    --background: #f7f5f0;
+    --white: #ffffff;
+
+    --text-dark: #192335;
+    --text-light: #f5f3ed;
+    --text-muted: #aab4c3;
+    --paragraph: #687386;
+
+    --border: #e7e5df;
+
+    --shadow: 0 15px 40px rgba(16, 24, 39, 0.08);
+
+    --radius: 18px;
+
+    --transition: all 0.3s ease;
+
+    --container: 1150px;
+
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family:
+        "Inter",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    background: var(--background);
+
+    color: var(--text-dark);
+
+    line-height: 1.7;
+
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+::selection {
+    background: var(--accent);
+    color: var(--primary);
+}
+
+
+
+
+.hanni-section {
+    padding: 110px 24px;
+}
+
+.hanni-section-container {
+    width: 100%;
+    max-width: var(--container);
+    margin: 0 auto;
+}
+
+.hanni-section-heading {
+    max-width: 650px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.hanni-section-subtitle {
+    display: inline-block;
+
+    color: #a77b29;
+
+    font-size: 0.78rem;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 14px;
+}
+
+.hanni-section-heading h2 {
+    font-size: clamp(2rem, 5vw, 3rem);
+
+    color: var(--primary);
+
+    line-height: 1.2;
+
+    letter-spacing: -1.5px;
+
+    margin-bottom: 17px;
+}
+
+.hanni-section-heading p {
+    color: var(--paragraph);
+    font-size: 1rem;
+}
+
+
+
+.hanni-site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(16, 24, 39, 0.97);
+
+    backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.hanni-navbar {
+    max-width: 1250px;
+
+    margin: auto;
+
+    padding: 18px 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+.hanni-logo h2 {
+    color: var(--white);
+
+    font-size: 1.8rem;
+
+    font-weight: 800;
+
+    letter-spacing: -1px;
+}
+
+.hanni-logo-highlight {
+    color: var(--accent);
+}
+
+.hanni-nav-links {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 25px;
+}
+
+.hanni-nav-links a {
+    color: #c7ced8;
+
+    font-size: 0.86rem;
+
+    font-weight: 600;
+
+    transition: var(--transition);
+
+    position: relative;
+}
+
+.hanni-nav-links a::after {
+    content: "";
+
+    position: absolute;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--accent);
+
+    bottom: -7px;
+
+    left: 0;
+
+    transition: var(--transition);
+}
+
+.hanni-nav-links a:hover {
+    color: var(--accent-light);
+}
+
+.hanni-nav-links a:hover::after {
+    width: 100%;
+}
+
+
+
+.hanni-hero-section {
+    background:
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(217,164,65,0.13),
+            transparent 35%
+        ),
+        var(--primary);
+
+    color: var(--white);
+
+    padding: 110px 25px 120px;
+
+    min-height: 680px;
+
+    display: flex;
+
+    align-items: center;
+}
+
+.hanni-hero-container {
+    max-width: 1150px;
+
+    margin: auto;
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1.3fr 0.7fr;
+
+    align-items: center;
+
+    gap: 75px;
+}
+ .hanni-hero-label {
+    color: var(--accent-light);
+
+    font-size: 0.78rem;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+}
+
+.hanni-hero-title {
+    font-size: clamp(2.6rem, 5.5vw, 4.7rem);
+
+    line-height: 1.12;
+
+    letter-spacing: -2.5px;
+
+    font-weight: 800;
+
+    margin-bottom: 28px;
+
+    max-width: 750px;
+}
+
+.hanni-highlight {
+    color: var(--accent);
+}
+
+.hanni-hero-description {
+    color: #bdc6d3;
+
+    font-size: 1.05rem;
+
+    max-width: 580px;
+
+    margin-bottom: 18px;
+}
+
+.hanni-hero-buttons {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 16px;
+
+    margin: 35px 0;
+}
+
+.hanni-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 14px 26px;
+
+    border-radius: 8px;
+
+    font-weight: 700;
+
+    font-size: 0.92rem;
+
+    transition: var(--transition);
+
+    border: 1px solid transparent;
+}
+
+.hanni-btn-primary {
+    background: var(--accent);
+
+    color: var(--primary);
+}
+
+.hanni-btn-primary:hover {
+    background: var(--accent-light);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 25px rgba(217,164,65,0.2);
+}
+
+.hanni-btn-secondary {
+    border-color: rgba(255,255,255,0.35);
+
+    color: var(--white);
+}
+
+.hanni-btn-secondary:hover {
+    border-color: var(--accent);
+
+    color: var(--accent-light);
+
+    transform: translateY(-4px);
+}
+
+.hanni-hero-location {
+    color: #aab4c3;
+
+    font-size: 0.88rem;
+
+    margin-top: 30px;
+}
+
+.hanni-location-label {
+    color: var(--accent-light);
+
+    font-weight: 700;
+}
+
+.hanni-hero-image {
+    position: relative;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid var(--accent);
+    box-shadow: 0 15px 45px rgba(0,0,0, 0.3);
+    margin: auto;
+}
+
+.hanni-hero-image img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center-top;
+
+    border-radius: 50%;
+
+    
+}
+
+.hanni-hero-image figcaption {
+    display: none;
+}
+
+
+
+.hanni-about-section {
+    background: var(--background);
+}
+
+.hanni-about-content {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+.hanni-about-card {
+    background: var(--white);
+
+    padding: 35px;
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+
+    transition: var(--transition);
+}
+
+.hanni-about-card:hover {
+    transform: translateY(-6px);
+
+    border-color: var(--accent);
+}
+
+.hanni-about-card h3 {
+    color: var(--primary);
+
+    font-size: 1.35rem;
+
+    margin-bottom: 18px;
+}
+
+.hanni-about-card p {
+    color: var(--paragraph);
+
+    font-size: 0.96rem;
+
+    margin-bottom: 15px;
+}
+
+.hanni-mission-card {
+    grid-column: 1 / -1;
+
+    background: var(--primary);
+}
+
+.hanni-mission-card h3 {
+    color: var(--text-light);
+}
+
+.hanni-mission-card p {
+    color: #c4ccd6;
+}
+
+.hanni-interests-list {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 14px;
+}
+
+.hanni-interests-list li {
+    color: var(--paragraph);
+
+    padding-left: 20px;
+
+    position: relative;
+}
+
+.hanni-interests-list li::before {
+    content: "✦";
+
+    position: absolute;
+
+    left: 0;
+
+    color: var(--accent);
+}
+
+
+
+.hanni-education-section {
+    background: #eeece6;
+}
+
+.hanni-education-content {
+    display: grid;
+
+    grid-template-columns: 1.3fr 0.7fr;
+
+    gap: 25px;
+}
+
+.hanni-education-card {
+    background: var(--white);
+
+    padding: 38px;
+
+    border-radius: var(--radius);
+
+    border-left: 4px solid var(--accent);
+
+    box-shadow: var(--shadow);
+}
+
+.hanni-education-card h3 {
+    font-size: 1.4rem;
+
+    margin-bottom: 12px;
+
+    color: var(--primary);
+}
+
+.hanni-education-card p {
+    color: var(--paragraph);
+
+    margin-bottom: 18px;
+}
+
+.hanni-education-status {
+    color: #a77b29 !important;
+
+    font-weight: 700;
+}
+
+.hanni-education-card h4 {
+    margin: 20px 0 12px;
+}
+
+.hanni-course-list {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 12px;
+}
+.hanni-course-list li {
+    color: var(--paragraph);
+
+    padding: 10px 12px;
+
+    background: #f6f5f1;
+
+    border-radius: 7px;
+
+    font-size: 0.9rem;
+}
+
+
+.hanni-skills-section {
+    background: var(--primary);
+}
+
+.hanni-skills-section .hanni-section-heading h2 {
+    color: var(--primary);
+}
+
+.hanni-skills-section .hanni-section-heading p {
+    color: var(--text-muted);
+}
+
+.hanni-skills-container {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+.hanni-skill-card {
+    background: var(--secondary);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    padding: 35px;
+
+    border-radius: var(--radius);
+
+    transition: var(--transition);
+}
+
+.hanni-skill-card:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--accent);
+}
+
+.hanni-skill-card-header {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.hanni-skill-number {
+    color: var(--accent);
+
+    font-size: 1.1rem;
+
+    font-weight: 800;
+}
+
+.hanni-skill-card h3 {
+    color: var(--accent);
+
+    font-size: 1.2rem;
+}
+
+.hanni-skill-item {
+    padding: 18px 0;
+
+    border-bottom: 1px solid rgba(255,255,255,0.09);
+}
+
+.hanni-skill-item:last-child {
+    border-bottom: none;
+}
+
+.hanni-skill-item h4 {
+    color: var(--accent-light);
+
+    font-size: 1rem;
+
+    margin-bottom: 8px;
+}
+
+.hanni-skill-item p {
+    color: #b4bfce;
+
+    font-size: 0.9rem;
+}
+
+.hanni-skill-list {
+    display: grid;
+
+    gap: 15px;
+}
+
+.hanni-skill-list li {
+    color: #c0c9d5;
+
+    padding-left: 23px;
+
+    position: relative;
+}
+
+.hanni-skill-list li::before {
+    content: "✓";
+
+    position: absolute;
+
+    left: 0;
+
+    color: var(--accent);
+}
+
+
+
+.hanni-projects-section {
+    background: var(--background);
+}
+
+.hanni-projects-container {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+}
+
+.hanni-project-card {
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+
+    transition: var(--transition);
+}
+
+.hanni-project-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 22px 50px rgba(16,24,39,0.14);
+
+    border-color: var(--accent);
+}
+
+.hanni-project-image {
+    height: 320px;
+    width: 320px;
+    margin: auto;
+    border-radius: 50%;
+    border: 5px solid var(--accent);
+    box-shadow: 0 15px 45px rgba(0,0,0, 0.3);
+    background: #e9e6df;
+}
+
+.hanni-project-image img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover-top;
+    border-radius: 50%;
+
+    transition: transform 0.6s ease;
+}
+
+.hanni-project-card:hover .hanni-project-image img {
+    transform: scale(1.06);
+}
+
+.hanni-project-content {
+    padding: 30px;
+}
+
+.hanni-project-number {
+    color: #a77b29;
+
+    font-size: 0.76rem;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+.hanni-project-content h3 {
+    color: var(--primary);
+
+    font-size: 1.35rem;
+
+    line-height: 1.4;
+
+    margin: 12px 0;
+}
+
+.hanni-project-content p {
+    color: var(--paragraph);
+
+    font-size: 0.94rem;
+
+    margin-bottom: 15px;
+}
+
+.hanni-project-content h4 {
+    color: var(--primary);
+
+    margin: 20px 0 12px;
+}
+
+.hanni-technology-list {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 9px;
+
+    margin-bottom: 22px;
+}
+
+.hanni-technology-list li {
+    background: #f1eee7;
+
+    color: #76571e;
+
+    padding: 6px 12px;
+
+    border-radius: 5px;
+
+    font-size: 0.78rem;
+
+    font-weight: 700;
+}
+
+.hanni-project-links {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-top: 20px;
+}
+
+.hanni-project-link {
+    color: #8d671f;
+
+    font-size: 0.87rem;
+
+    font-weight: 800;
+
+    transition: var(--transition);
+}
+
+.hanni-project-link:hover {
+    color: var(--primary);
+
+    text-decoration: underline;
+}
+
+.hanni-all-projects-link {
+    text-align: center;
+
+    margin-top: 55px;
+}
+
+.hanni-all-projects-link p {
+    color: var(--paragraph);
+
+    margin-bottom: 22px;
+}
+
+
+
+
+.hanni-tools-section {
+    background: #eeece6;
+}
+
+.hanni-tools-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.hanni-tool-card {
+    background: var(--white);
+
+    padding: 35px;
+ border-radius: var(--radius);
+
+    border: 1px solid var(--border);
+
+    box-shadow: var(--shadow);
+
+    transition: var(--transition);
+}
+
+.hanni-tool-card:hover {
+    transform: translateY(-6px);
+
+    border-color: var(--accent);
+}
+
+.hanni-tool-card h3 {
+    color: var(--primary);
+
+    font-size: 1.15rem;
+
+    margin-bottom: 20px;
+}
+
+.hanni-tool-card ul {
+    display: grid;
+
+    gap: 12px;
+}
+
+.hanni-tool-card li {
+    color: var(--paragraph);
+
+    padding-left: 20px;
+
+    position: relative;
+}
+
+.hanni-tool-card li::before {
+    content: "✦";
+
+    position: absolute;
+
+    left: 0;
+
+    color: var(--accent);
+}
+
+
+
+.hanni-journey-section {
+    background: var(--primary);
+}
+
+.hanni-journey-section .hanni-section-heading h2 {
+    color: var(--primary);
+}
+
+.hanni-journey-section .hanni-section-heading p {
+    color: var(--text-muted);
+}
+
+.hanni-journey-content {
+    max-width: 850px;
+
+    margin: auto;
+}
+
+.hanni-journey-card {
+    background: var(--secondary);
+
+    padding: 45px;
+
+    border-radius: var(--radius);
+
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.hanni-journey-card > p {
+    color: #c3ccd7;
+
+    font-size: 1.05rem;
+
+    margin-bottom: 35px;
+}
+
+.hanni-journey-card h3 {
+    color: var(--accent-light);
+
+    font-size: 1.35rem;
+
+    margin: 30px 0 18px;
+}
+
+.hanni-learning-list,
+.hanni-goals-list {
+    display: grid;
+
+    gap: 14px;
+}
+
+.hanni-learning-list li,
+.hanni-goals-list li {
+    color: #c3ccd7;
+
+    padding-left: 25px;
+
+    position: relative;
+}
+
+.hanni-learning-list li::before {
+    content: "→";
+
+    color: var(--accent);
+
+    position: absolute;
+
+    left: 0;
+}
+
+.hanni-goals-list li::before {
+    content: "✦";
+
+    color: var(--accent);
+
+    position: absolute;
+
+    left: 0;
+}
+
+
+
+
+.hanni-contact-section {
+    background: var(--background);
+}
+
+.hanni-contact-container {
+    display: grid;
+
+    grid-template-columns: 0.8fr 1.2fr;
+
+    gap: 35px;
+
+    align-items: start;
+}
+
+.hanni-contact-information,
+.hanni-contact-form-container {
+    background: var(--white);
+
+    padding: 35px;
+
+    border-radius: var(--radius);
+
+    border: 1px solid var(--border);
+
+    box-shadow: var(--shadow);
+}
+
+.hanni-contact-information h3,
+.hanni-contact-form-container h3 {
+    color: var(--primary);
+
+    font-size: 1.35rem;
+
+    margin-bottom: 25px;
+}
+
+.hanni-contact-details {
+    font-style: normal;
+}
+
+.hanni-contact-details p {
+    color: var(--paragraph);
+
+    margin-bottom: 20px;
+
+    overflow-wrap: anywhere;
+}
+
+.hanni-contact-label {
+    color: var(--primary);
+
+    font-weight: 800;
+
+    display: block;
+
+    margin-bottom: 5px;
+}
+
+.hanni-contact-details a {
+    color: #98701f;
+
+    font-weight: 600;
+}
+
+.hanni-contact-details a:hover {
+    text-decoration: underline;
+}
+
+
+.hanni-form-fieldset {
+    border: none;
+}
+
+.hanni-form-fieldset legend {
+    position: absolute;
+
+    width: 1px;
+
+    height: 1px;
+
+    overflow: hidden;
+
+    clip: rect(0, 0, 0, 0);
+
+    white-space: nowrap;
+}
+
+.hanni-form-group {
+    margin-bottom: 22px;
+}
+
+.hanni-form-group label {
+    display: block;
+
+    color: var(--primary);
+
+    font-weight: 700;
+
+    font-size: 0.9rem;
+
+    margin-bottom: 9px;
+}
+
+.hanni-form-input,
+.hanni-form-textarea {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: 1px solid #dfe1e5;
+
+    border-radius: 8px;
+
+    background: #fafaf9;
+
+    color: var(--text-dark);
+
+    outline: none;
+
+    transition: var(--transition);
+}
+
+.hanni-form-input:focus,
+.hanni-form-textarea:focus {
+    border-color: var(--accent);
+
+    box-shadow: 0 0 0 3px rgba(217,164,65,0.13);
+
+    background: var(--white);
+}
+
+.hanni-form-textarea {
+    resize: vertical;
+
+    min-height: 150px;
+}
+
+.hanni-btn-submit {
+    background: var(--primary);
+
+    color: var(--white);
+
+    border: none;
+
+    width: 100%;
+}
+
+.hanni-btn-submit:hover {
+    background: #263a55;
+
+    transform: translateY(-3px);
+}
+
+.hanni-form-note {
+    color: var(--paragraph);
+
+    font-size: 0.82rem;
+
+    margin-top: 20px;
+}
+
+
+
+.site-footer {
+    background: #0b1220;
+    color: #ffffff;
+    padding: 85px 25px 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+.site-footer::before {
+    content: "";
+    position: absolute;
+    top: -150px;
+    right: -100px;
+    width: 350px;
+    height: 350px;
+    background: rgba(217, 164, 65, 0.08);
+    border-radius: 50%;
+    filter: blur(80px);
+    pointer-events: none;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+}
+
+/* MAIN FOOTER */
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 45px;
+    padding-bottom: 55px;
+}
+
+/* BRAND */
+
+.footer-logo {
+    display: inline-block;
+    color: #ffffff;
+    font-size: 2.1rem;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+}
+
+.footer-logo span {
+    color: #d9a441;
+}
+
+.footer-description {
+    color: #aab4c3;
+    font-size: 0.92rem;
+    line-height: 1.9;
+    max-width: 300px;
+    margin-bottom: 22px;
+}
+
+.footer-location {
+    color: #e2e5eb;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+}
+
+.footer-availability {
+    color: #e0b75e;
+    font-size: 0.82rem;
+    line-height: 1.7;
+}
+
+/* FOOTER HEADINGS */
+
+.footer-column h3 {
+    color: #ffffff;
+    font-size: 1.05rem;
+    margin-bottom: 25px;
+    padding-bottom: 13px;
+    position: relative;
+}
+
+.footer-column h3::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 38px;
+    height: 2px;
+    background: #d9a441;
+}
+
+/* NAVIGATION LINKS */
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    list-style: none;
+}
+
+.footer-links a {
+    color: #aab4c3;
+    font-size: 0.88rem;
+    transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #f0c878;
+    padding-left: 7px;
+}
+
+/* SOCIAL LINKS */
+
+.footer-social > p {
+    color: #aab4c3;
+    font-size: 0.88rem;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: #dce2eb;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    color: #f0c878;
+    transform: translateX(6px);
+}
+
+.social-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(217, 164, 65, 0.5);
+    border-radius: 10px;
+    color: #f0c878;
+    font-weight: 800;
+    transition: all 0.3s ease;
+}
+
+.social-link:hover .social-icon {
+    background: #d9a441;
+    color: #101827;
+    border-color: #d9a441;
+}
+
+/* DIVIDER */
+
+.footer-divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.12);
+    margin-bottom: 25px;
+}
+
+/* BOTTOM FOOTER */
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.footer-bottom p {
+    color: #8793a4;
+    font-size: 0.84rem;
+}
+
+.footer-bottom strong {
+    color: #f0c878;
+}
+
+.footer-heart {
+    color: #e8a05c;
+}
+
+.back-to-top {
+    color: #f0c878;
+    font-size: 0.88rem;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.back-to-top:hover {
+    color: #ffffff;
+    transform: translateY(-4px);
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.site-footer a:focus-visible {
+    outline: 2px solid #f0c878;
+    outline-offset: 5px;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .site-footer {
+        padding: 60px 22px 25px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .footer-description {
+        max-width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+}
+
+/* SMALL SCREENS */
+
+@media (max-width: 350px) {
+    .footer-logo {
+        font-size: 1.8rem;
+    }
+    .footer-column h3 {
+        font-size: 1rem;
+    }
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--accent);
+
+    outline-offset: 4px;
+}
+
+
+
+@media (max-width: 950px) {
+
+    .hanni-navbar {
+        flex-direction: column;
+
+        gap: 18px;
+    }
+
+    .hanni-nav-links {
+        flex-wrap: wrap;
+
+        gap: 15px 22px;
+    }
+
+    .hanni-hero-container {
+        grid-template-columns: 1fr 0.75fr;
+
+        gap: 35px;
+    }
+
+    .hanni-hero-title {
+        font-size: 3.1rem;
+    }
+
+    .hanni-tools-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hanni-contact-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+
+@media (max-width: 650px) {
+
+    .hanni-section {
+        padding: 75px 18px;
+    }
+
+    .hanni-navbar {
+        padding: 17px 18px;
+    }
+
+    .hanni-nav-links {
+        gap: 12px 16px;
+    }
+
+    .hanni-nav-links a {
+        font-size: 0.79rem;
+    }
+
+    .hanni-hero-section {
+        padding: 75px 20px;
+
+        min-height: auto;
+    }
+
+    .hanni-hero-container {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+        gap: 45px;
+    }
+
+    .hanni-hero-title {
+        font-size: 2.6rem;
+
+        letter-spacing: -1.5px;
+    }
+
+    .hanni-hero-description {
+        font-size: 0.95rem;
+    }
+
+    .hanni-hero-buttons {
+        justify-content: center;
+    }
+
+    .hanni-hero-image {
+        max-width: 280px;
+    }
+
+    .hanni-hero-image img {
+        height: 350px;
+    }
+
+    .hanni-section-heading {
+        margin-bottom: 40px;
+    }
+
+    .hanni-about-content,
+    .hanni-education-content,
+    .hanni-skills-container,
+    .hanni-projects-container,
+    .hanni-tools-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hanni-mission-card {
+        grid-column: auto;
+    }
+
+    .hanni-about-card,
+    .hanni-education-card,
+    .hanni-skill-card,
+    .hanni-project-content,
+    .hanni-tool-card,
+    .hanni-journey-card,
+    .hanni-contact-information,
+    .hanni-contact-form-container {
+        padding: 25px;
+    }
+
+    .hanni-interests-list,
+    .hanni-course-list {
+        grid-template-columns: 1fr;
+    }
+
+    .hanni-project-image {
+        height: 220px;
+    }
+
+    .hanni-footer-bottom {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+}
+
+
+
+@media (max-width: 380px) {
+
+    .hanni-hero-title {
+        font-size: 2.15rem;
+    }
+
+    .hanni-hero-buttons {
+        flex-direction: column;
+    }
+
+    .hanni-btn {
+        width: 100%;
+    }
+
+    .hanni-nav-links {
+        gap: 10px;
+    }
+
+    .hanni-nav-links a {
+        font-size: 0.73rem;
+    }
+
+    .hanni-project-links {
+        flex-direction: column;
+    }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+
+        animation-duration: 0.01ms !important;
+
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
+/* JavaScript scroll reveal animation */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Active navigation link */
+
+.hanni-nav-links a.active {
+    color: var(--accent);
+}
+
+/* Respect reduced motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+html{
+    scroll-behavior: smooth;
+
+}
+.hanni-hero-section{
+    scroll-margin-top: 90px;
+}
